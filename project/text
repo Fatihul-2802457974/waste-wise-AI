@@ -1,0 +1,14 @@
+
+---
+
+## **STEP 6: JALANKAN SEMUA**
+
+```powershell
+# Test basic version
+waste_wise.py
+
+# Test AI version  
+waste_wise_ai.py
+
+# Test web dashboard (di terminal lain)
+waste_wise_dashboard.py
